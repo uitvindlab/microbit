@@ -1,0 +1,16 @@
+{
+    "name": "robotauto-nl",
+    "version": "0.0.1",
+    "description": "Dutch kid-friendly blocks for the Keyestudio 4WD mecanum robot car V2 (KS4034)",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "robot.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
