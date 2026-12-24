@@ -200,6 +200,17 @@ Start page: https://uitvindlab.nl/microbit/
 | 110 | Geheime klopcode | knocks via the microphone or button A in one function, time gaps in a list, recording a pattern, comparing each gap within a margin |
 <!-- end lessons 106-110 -->
 
+<!-- lessons 111-113 -->
+
+**Rekenlab: times tables and dividing** (groep 5-8)
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 111 | Flitsmachine | random times-table sums joined into text, the answer on A, a flag so B counts each sum once, a short round of 12 with a score |
+| 112 | Tafeldobbelsteen | two random factors, multiplication as repeated jumps in a repeat loop, a rectangle of lights with nested for loops when both factors fit |
+| 113 | Deelmachine | dividing as repeated subtraction in a while loop, quotient and remainder, checking with quotient x divisor + remainder, why you cannot divide by 0 |
+<!-- end lessons 111-113 -->
+
 **Robot car** (Keyestudio 4WD mecanum robot car V2, KS4034). These use the Dutch blocks in [`robot/`](robot), which the tutorials load automatically. Their start page is `robot.html`.
 
 | # | Tutorial | Teaches |
