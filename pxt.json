@@ -1,6 +1,6 @@
 {
     "name": "uitvindlab-microbit",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "Dutch step-by-step micro:bit tutorials for MakeCode",
     "dependencies": {
         "core": "*",
@@ -95,7 +95,32 @@
         "les82.md",
         "les83.md",
         "les84.md",
-        "les85.md"
+        "les85.md",
+        "les86.md",
+        "les87.md",
+        "les88.md",
+        "les89.md",
+        "les90.md",
+        "les91.md",
+        "les92.md",
+        "les93.md",
+        "les94.md",
+        "les95.md",
+        "les96.md",
+        "les97.md",
+        "les98.md",
+        "les99.md",
+        "les100.md",
+        "les101.md",
+        "les102.md",
+        "les103.md",
+        "les104.md",
+        "les105.md",
+        "les106.md",
+        "les107.md",
+        "les108.md",
+        "les109.md",
+        "les110.md"
     ],
     "supportedTargets": [
         "microbit"

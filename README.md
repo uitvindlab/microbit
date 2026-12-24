@@ -135,6 +135,71 @@ Start page: https://uitvindlab.nl/microbit/
 | 84 | Melkpak-robot |
 <!-- end lessons 41-85 -->
 
+<!-- lessons 86-90 -->
+
+**Inventions at home**
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 86 | Voerautomaat | servo flap as a portion dispenser, functions, a daily maximum, timed with an interval |
+| 87 | Kattenluik-teller | magnet on a cat flap, counting each opening once with a while loop, running time in minutes |
+| 88 | Kattenspeeltje | random moments and random patterns on a servo, reacting to a tap with the accelerometer |
+| 89 | Vergeet-me-niet-doosje | light sensor inside a box, countdown in hours, beeping until the lid opens |
+| 90 | Knipperrugzak | tilt arrows that blink, a brake light when you stop moving, two forever loops |
+<!-- end lessons 86-90 -->
+
+<!-- lessons 91-95 -->
+
+**Measuring and exploring**
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 91 | Fiets-wandelteller | magnet on a spoke counted by the compass while walking the bike, distance from the wheel circumference, speed per 10 seconds in km/h, top speed |
+| 92 | Koelkast-spion | data logger with timestamps in minutes, light and temperature in a closed bag in the fridge, counting door openings |
+| 93 | Boomhoogte-meter | pitch angle with a straw as a sight, 45 degree trick, step length and eye height, absolute value |
+| 94 | Valtest: het veiligste pakketje | free-fall detection, peak acceleration at 8 g, a fair test with five drops and an average |
+| 95 | Basketbal-scorebord | sloping foil flap switch on a pin, two conditions with and, a 30 second round, high score |
+<!-- end lessons 91-95 -->
+
+<!-- lessons 96-100 -->
+
+**Working together over radio**
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 96 | Quizknoppen | broadcast, three message kinds as a small protocol, first arrival wins and the rest is ignored, a reply addressed by name |
+| 97 | Fluisterketting | low transmit power, passing a packet along with a hop counter, ignoring duplicates, a hop limit, sending twice against loss |
+| 98 | Weerstation op afstand | sender and receiver roles, named values every minute, detecting a lost connection with the running time |
+| 99 | Verkeerslichten-kruispunt | passing a turn (token) to a numbered light, all-red clearance, flashing amber when messages stop |
+| 100 | Deurbel met antwoord | acknowledgement, retrying up to five times, giving up, the first answer counts |
+<!-- end lessons 96-100 -->
+
+<!-- lessons 101-105 -->
+
+**Bigger builds with a servo, foil and a magnet**
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 101 | Plant geeft zichzelf water | soil moisture with two nails and a measured threshold, a servo tipping a cup once, remembering an empty cup, water safety |
+| 102 | Tekenrobot | one servo as a pen arm, patterns chosen with a counter, a loop with growing angles, random angles, why real plotters use more motors |
+| 103 | Zonnevolger | a scan search: try every angle, keep the record and where it was, then go back to the best one |
+| 104 | Slimme spaarpot | a coin closing a foil switch on a slide, ignoring double counts with the running time, a savings goal with a tune |
+| 105 | Deuralarm met magneet | a magnet contact with a measured threshold, a state machine with exit and entry delays, a secret code to switch off |
+<!-- end lessons 101-105 -->
+
+<!-- lessons 106-110 -->
+
+**Sound, a marble maze, mail, rain and a knock code**
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 106 | Geluidsstoplicht | microphone level averaged over 20 samples, two measured thresholds, a measuring mode toggled with a button, why the light stays silent |
+| 107 | Doolhof van karton | a state variable (ready, countdown, running), polling a foil switch the marble stays on instead of a release event, seconds with one decimal, best time, false start check |
+| 108 | Brievenbusmelder | tilt of a cardboard flap measured against a rest value taken with A+B, sending twice, ignoring the repeat by time, waiting until the flap closes |
+| 109 | Regenmelder voor de was | a rain plate on a touch pin, wet and dry states with a one-minute dry delay, ignoring repeated news, repeating the state every minute against lost messages |
+| 110 | Geheime klopcode | knocks via the microphone or button A in one function, time gaps in a list, recording a pattern, comparing each gap within a margin |
+<!-- end lessons 106-110 -->
+
 **Robot car** (Keyestudio 4WD mecanum robot car V2, KS4034). These use the Dutch blocks in [`robot/`](robot), which the tutorials load automatically. Their start page is `robot.html`.
 
 | # | Tutorial | Teaches |
