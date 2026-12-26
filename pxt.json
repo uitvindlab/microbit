@@ -1,6 +1,6 @@
 {
     "name": "uitvindlab-microbit",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "Dutch step-by-step micro:bit tutorials for MakeCode",
     "dependencies": {
         "core": "*",
@@ -123,7 +123,8 @@
         "les110.md",
         "les111.md",
         "les112.md",
-        "les113.md"
+        "les113.md",
+        "les114.md"
     ],
     "supportedTargets": [
         "microbit"

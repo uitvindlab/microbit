@@ -211,6 +211,15 @@ Start page: https://uitvindlab.nl/microbit/
 | 113 | Deelmachine | dividing as repeated subtraction in a while loop, quotient and remainder, checking with quotient x divisor + remainder, why you cannot divide by 0 |
 <!-- end lessons 111-113 -->
 
+<!-- lesson 114 -->
+
+**Working together over radio** (continued)
+
+| # | Tutorial | Teaches |
+|---|----------|---------|
+| 114 | Portofoon | a list of short messages picked with A and wrapped back to 0, the first character of a text, sending text and numbers, logo touched and released as a push-to-talk button, a tone that runs until stopped, why voice does not fit in a radio packet |
+<!-- end lesson 114 -->
+
 **Robot car** (Keyestudio 4WD mecanum robot car V2, KS4034). These use the Dutch blocks in [`robot/`](robot), which the tutorials load automatically. Their start page is `robot.html`.
 
 | # | Tutorial | Teaches |
